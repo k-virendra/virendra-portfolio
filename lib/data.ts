@@ -1,0 +1,347 @@
+export const personal = {
+  name: 'Virendra Kumar',
+  title: 'Full Stack & Mobile App Developer',
+  subtitle: 'React Native · Next.js · TypeScript',
+  tagline: 'Building Full Stack & Mobile Products for Global Clients',
+  summary:
+    'I am a Full Stack and Mobile App Developer with over six years of experience building exceptional digital products — from cross-platform React Native apps to modern web applications with Next.js and TypeScript. I excel in crafting performant, user-friendly interfaces and scalable backend integrations, leveraging advanced state management and clean architecture. My goal is to deliver high-quality, end-to-end software solutions for startups and enterprises alike.',
+  location: 'Gurugram, Haryana 122001, India',
+  phone: '+91 95295-42216',
+  email: 'virendrasheoran90@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/virendev',
+  github: 'https://github.com/virendrakumar',
+  cv: '/virendra-kumar-cv.pdf', // Add your CV PDF to public/virendra-kumar-cv.pdf
+  yearsOfExperience: 6,
+  projectsCompleted: 40,
+  happyClients: 25,
+  appsPublished: 15,
+}
+
+export const skills = [
+  {
+    category: 'Mobile Development',
+    icon: '📱',
+    color: 'from-violet-500 to-indigo-500',
+    items: [
+      { name: 'React Native', level: 98 },
+      { name: 'iOS Development', level: 88 },
+      { name: 'Android Development', level: 88 },
+      { name: 'App Store Deployment', level: 95 },
+      { name: 'Push Notifications', level: 90 },
+      { name: 'In-App Purchases', level: 85 },
+    ],
+  },
+  {
+    category: 'Frontend',
+    icon: '🎨',
+    color: 'from-cyan-500 to-blue-500',
+    items: [
+      { name: 'React JS', level: 90 },
+      { name: 'TypeScript', level: 92 },
+      { name: 'JavaScript', level: 95 },
+      { name: 'React Hooks', level: 95 },
+      { name: 'Next.js', level: 80 },
+    ],
+  },
+  {
+    category: 'State & Data',
+    icon: '⚙️',
+    color: 'from-emerald-500 to-teal-500',
+    items: [
+      { name: 'Redux Toolkit', level: 92 },
+      { name: 'React Query', level: 90 },
+      { name: 'Context API', level: 93 },
+      { name: 'REST APIs', level: 95 },
+      { name: 'Caching', level: 88 },
+    ],
+  },
+  {
+    category: 'Tools & Services',
+    icon: '🛠️',
+    color: 'from-orange-500 to-rose-500',
+    items: [
+      { name: 'Firebase', level: 87 },
+      { name: 'Git', level: 92 },
+      { name: 'CI/CD Pipelines', level: 85 },
+      { name: 'AEM (Adobe Experience Manager)', level: 78 },
+      { name: 'Payment Gateways', level: 85 },
+    ],
+  },
+]
+
+export const experience = [
+  {
+    id: 1,
+    role: 'Freelance Mobile App Developer',
+    company: 'Self-Employed',
+    location: 'Gurgaon, India',
+    duration: 'November 2024 – Present',
+    type: 'Freelance',
+    current: true,
+    color: 'from-cyan-500 to-blue-600',
+    highlights: [
+      'Developed mobile applications using React Native with scalable, modular architecture.',
+      'Managed complete project lifecycle: requirements, UI development, backend integration, testing, and deployment.',
+      'Published applications on Google Play Store and Apple App Store, handling listings and compliance.',
+      'Leveraged React Query and Redux Toolkit for efficient data and state management flows.',
+      'Conducted thorough debugging and performance optimization to enhance user experience.',
+      'Implemented reusable UI components maintaining clean, well-documented code.',
+    ],
+  },
+  {
+    id: 2,
+    role: 'Senior React Native Developer',
+    company: 'AlmaBay',
+    location: 'Chandigarh, India',
+    duration: 'February 2024 – November 2024',
+    type: 'Full-time',
+    current: false,
+    color: 'from-emerald-500 to-teal-600',
+    highlights: [
+      'Led a team of two Junior Developers, mentoring to improve their coding skills and best practices.',
+      'Maintained codebase with thorough PR review processes to ensure code quality before merging.',
+      'Implemented React Query for efficient data caching and API call management, improving performance.',
+      'Leveraged Redux Toolkit for robust state management, ensuring scalable and maintainable architecture.',
+      'Actively engaged in debugging, performance tuning, and optimizing app functionalities.',
+      'Collaborated closely with designers and backend teams to align on feature implementation.',
+      'Managed entire app release cycle for both Google Play Store and Apple App Store.',
+    ],
+  },
+  {
+    id: 3,
+    role: 'Senior Software Engineer',
+    company: 'NotionMindz Technology LLP',
+    location: 'Noida, India',
+    duration: 'February 2023 – January 2024',
+    type: 'Full-time',
+    current: false,
+    color: 'from-rose-500 to-pink-600',
+    highlights: [
+      'Implemented TypeScript to enforce strong typing, reducing runtime errors and improving maintainability.',
+      'Leveraged TypeScript interfaces for clear documentation, facilitating seamless team collaboration.',
+      'Utilized React Hooks to manage state and side effects, streamlining component logic.',
+      'Implemented custom hooks for complex state management, resulting in modular code structures.',
+      'Integrated React Query for efficient data fetching and caching, optimizing application performance.',
+      'Implemented Context APIs to manage global state across components without prop drilling.',
+    ],
+  },
+  {
+    id: 4,
+    role: 'Senior Software Engineer',
+    company: 'Pi Labs Technology',
+    location: 'Mohali, India',
+    duration: 'September 2020 – February 2023',
+    type: 'Full-time',
+    current: false,
+    color: 'from-amber-500 to-orange-600',
+    highlights: [
+      'Developed React Hooks based components and implemented In-App Purchases for mini projects.',
+      'Collaborated on various modules, enhancing skills in React Hooks and project management.',
+      'Enhanced skills in In-App Purchases, React Native animations, and performance optimization.',
+      'Contributed to continuous improvement of mobile app development processes.',
+      'Conducted thorough testing and debugging to ensure high-quality, bug-free applications.',
+      'Managed entire app release cycle for both Google Play Store and Apple App Store.',
+    ],
+  },
+  {
+    id: 5,
+    role: 'Associate Software Engineer',
+    company: 'JumpGrowth',
+    location: 'Gurgaon, India',
+    duration: 'May 2019 – September 2020',
+    type: 'Full-time',
+    current: false,
+    color: 'from-indigo-500 to-violet-600',
+    highlights: [
+      'Collaborated with cross-functional teams to troubleshoot and optimize code for seamless performance.',
+      'Contributed to continuous improvement of the mobile app development process.',
+      'Implemented UI components and navigation features to enhance user experience.',
+      'Gained foundational experience in React Native ecosystem and mobile development workflows.',
+    ],
+  },
+]
+
+export const projects = [
+  {
+    id: 1,
+    title: 'AlmaBay Career Network App',
+    description:
+      'A professional networking and alumni management platform for universities and corporate organizations. Features job postings, mentorship matching, and event management with real-time notifications.',
+    longDescription:
+      'Led development of a comprehensive career networking mobile application serving thousands of alumni worldwide. Built robust features including job board, mentorship system, event management, and push notifications.',
+    tech: ['React Native', 'TypeScript', 'Redux Toolkit', 'React Query', 'Firebase', 'REST APIs'],
+    category: 'Career & Social',
+    image: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80',
+    color: 'from-violet-600 to-indigo-600',
+    liveUrl: 'https://almabay.com',
+    role: 'Senior React Native Developer',
+    featured: true,
+  },
+  {
+    id: 2,
+    title: 'Intelliswift Enterprise Mobile Suite',
+    description:
+      'Enterprise-grade mobile application integrated with Adobe Experience Manager (AEM) CMS, enabling content teams to push updates seamlessly to mobile users without app redeployment.',
+    longDescription:
+      'Architected and led development of an enterprise mobile suite with AEM CMS integration, CI/CD automation, and advanced performance optimization for thousands of enterprise users.',
+    tech: ['React Native', 'TypeScript', 'AEM APIs', 'CI/CD', 'Redux Toolkit', 'Push Notifications'],
+    category: 'Enterprise',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80',
+    color: 'from-cyan-600 to-blue-600',
+    liveUrl: 'https://intelliswift.com',
+    role: 'Senior React Native Engineer',
+    featured: true,
+  },
+  {
+    id: 3,
+    title: 'NotionMindz Business App',
+    description:
+      'A full-featured business management mobile application with real-time data syncing, complex workflow automation, and multi-role user access control, built with TypeScript and React Native.',
+    longDescription:
+      'Developed a scalable business management platform with TypeScript-first approach, custom React hooks, and React Query for optimal data handling and caching strategies.',
+    tech: ['React Native', 'TypeScript', 'React Query', 'Context API', 'REST APIs'],
+    category: 'Business',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
+    color: 'from-emerald-600 to-teal-600',
+    liveUrl: 'https://notionmindz.com',
+    role: 'Senior Software Engineer',
+    featured: false,
+  },
+  {
+    id: 4,
+    title: 'Pi Labs E-Commerce App with In-App Purchases',
+    description:
+      'A feature-rich e-commerce application with native In-App Purchases for iOS and Android, subscription management, product catalogs, and secure payment processing.',
+    longDescription:
+      'Implemented full In-App Purchase flows for both iOS App Store and Google Play Store, including subscription tiers, consumable purchases, and receipt validation.',
+    tech: ['React Native', 'In-App Purchases', 'React Hooks', 'Firebase', 'Payment Gateway'],
+    category: 'E-Commerce',
+    image: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80',
+    color: 'from-rose-600 to-pink-600',
+    liveUrl: 'https://pilabstech.com',
+    role: 'Senior Software Engineer',
+    featured: false,
+  },
+  {
+    id: 5,
+    title: 'JumpGrowth Startup Mobile App',
+    description:
+      'A startup-focused mobile application with an intuitive onboarding flow, social authentication, real-time chat, and push notifications — deployed on both iOS and Android platforms.',
+    longDescription:
+      'Built core mobile application features including navigation architecture, UI components, social login integration, and seamless App Store / Play Store deployment.',
+    tech: ['React Native', 'Firebase', 'Redux', 'REST APIs', 'Push Notifications'],
+    category: 'Startup',
+    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80',
+    color: 'from-amber-600 to-orange-600',
+    liveUrl: 'https://jumpgrowth.com',
+    role: 'Associate Software Engineer',
+    featured: false,
+  },
+]
+
+export const clientWork = [
+  {
+    id: 1,
+    title: 'NovaSaaS – Team Collaboration Platform',
+    description:
+      'A modern SaaS landing page for a B2B team collaboration startup. Features animated hero section, pricing tables, testimonials carousel, and interactive feature demos.',
+    tech: ['Next.js', 'TypeScript', 'Framer Motion', 'Tailwind CSS'],
+    category: 'SaaS Landing Page',
+    image: 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&q=80',
+    liveUrl: '',
+    color: 'from-violet-500 to-purple-600',
+    client: 'USA',
+    flag: '🇺🇸',
+    year: '2024',
+  },
+  {
+    id: 2,
+    title: 'Bella Cucina – Restaurant & Reservation',
+    description:
+      'Elegant restaurant website for an Italian fine dining establishment in London. Includes online table reservation, menu showcase, chef profiles, and gallery.',
+    tech: ['Next.js', 'React', 'Tailwind CSS', 'Stripe'],
+    category: 'Restaurant Website',
+    image: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80',
+    liveUrl: '',
+    color: 'from-amber-500 to-orange-600',
+    client: 'UK',
+    flag: '🇬🇧',
+    year: '2024',
+  },
+  {
+    id: 3,
+    title: 'LuxeRealty – Real Estate Platform',
+    description:
+      'Premium real estate web platform for a Dubai-based agency. Features property listings with advanced filters, virtual tours, mortgage calculator, and agent profiles.',
+    tech: ['Next.js', 'TypeScript', 'React Query', 'Mapbox'],
+    category: 'Real Estate Website',
+    image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80',
+    liveUrl: '',
+    color: 'from-cyan-500 to-blue-600',
+    client: 'UAE',
+    flag: '🇦🇪',
+    year: '2023',
+  },
+  {
+    id: 4,
+    title: 'FitForge – Fitness Coach Platform',
+    description:
+      'High-converting landing page and booking system for a certified fitness coach in Canada. Includes workout programs, client testimonials, transformation gallery, and Stripe checkout.',
+    tech: ['React.js', 'Next.js', 'Stripe', 'Tailwind CSS'],
+    category: 'Fitness Coach Website',
+    image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80',
+    liveUrl: '',
+    color: 'from-emerald-500 to-green-600',
+    client: 'Canada',
+    flag: '🇨🇦',
+    year: '2023',
+  },
+  {
+    id: 5,
+    title: 'Launchly – Startup Landing Page',
+    description:
+      'Conversion-optimized landing page for a German tech startup. Features animated product demos, investor section, team showcase, Newsletter integration, and multi-language support.',
+    tech: ['Next.js', 'Framer Motion', 'TypeScript', 'i18n'],
+    category: 'Startup Landing Page',
+    image: 'https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=800&q=80',
+    liveUrl: '',
+    color: 'from-rose-500 to-pink-600',
+    client: 'Germany',
+    flag: '🇩🇪',
+    year: '2024',
+  },
+  {
+    id: 6,
+    title: 'HealthNest – Telemedicine App Website',
+    description:
+      'Full-featured marketing website for a Singapore-based telemedicine startup. Includes doctor directory, appointment booking, app store links, and patient testimonials.',
+    tech: ['Next.js', 'React', 'Tailwind CSS', 'Calendly API'],
+    category: 'HealthTech Website',
+    image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80',
+    liveUrl: '',
+    color: 'from-teal-500 to-cyan-600',
+    client: 'Singapore',
+    flag: '🇸🇬',
+    year: '2023',
+  },
+]
+
+export const education = [
+  {
+    degree: "Bachelor's Degree in Computer Science",
+    institution: 'BKBIET',
+    year: '2018',
+    description: 'Bachelor of Technology in Computer Science & Engineering',
+  },
+]
+
+export const navLinks = [
+  { label: 'Home', href: '#hero' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Best Work', href: '#best-project' },
+  { label: 'Global Work', href: '#client-work' },
+  { label: 'Contact', href: '#contact' },
+]
